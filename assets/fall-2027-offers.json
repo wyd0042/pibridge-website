@@ -1,6 +1,16 @@
 [
   {
     "school": "伦敦政治经济学院",
+    "programme": "MSc Stochastic Finance and Machine Learning",
+    "status": "录取"
+  },
+  {
+    "school": "伦敦政治经济学院",
+    "programme": "MSc Financial Statistics",
+    "status": "录取"
+  },
+  {
+    "school": "伦敦政治经济学院",
     "programme": "MSc Data Science",
     "status": "录取"
   },
@@ -97,16 +107,6 @@
   {
     "school": "爱丁堡大学",
     "programme": "MSc Statistics with Data Science",
-    "status": "录取"
-  },
-  {
-    "school": "伦敦政治经济学院",
-    "programme": "MSc Stochastic Finance and Machine Learning",
-    "status": "录取"
-  },
-  {
-    "school": "伦敦政治经济学院",
-    "programme": "MSc Financial Statistics",
     "status": "录取"
   }
 ]

@@ -158,6 +158,7 @@ test('four navigation links, mobile menu, Escape and compact header work',async(
 
 test('27 Fall lists the current text-only results with recommendations identified',()=>{
  assert.equal(fall2027.length,22);
+ assert.deepEqual(fall2027.slice(0,2).map(o=>o.programme),['MSc Stochastic Finance and Machine Learning','MSc Financial Statistics']);
  assert.equal(fall2027.filter(o=>o.status==='推研').length,3);
  for(const page of ['index.html','cases.html']){
   const doc=new JSDOM(rendered[page]).window.document;
