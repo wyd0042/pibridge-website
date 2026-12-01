@@ -156,14 +156,14 @@ test('four navigation links, mobile menu, Escape and compact header work',async(
   dom.window.close();
 });
 
-test('27 Fall lists all twenty text-only results with recommendations identified',()=>{
- assert.equal(fall2027.length,20);
+test('27 Fall lists the current text-only results with recommendations identified',()=>{
+ assert.equal(fall2027.length,22);
  assert.equal(fall2027.filter(o=>o.status==='推研').length,3);
  for(const page of ['index.html','cases.html']){
   const doc=new JSDOM(rendered[page]).window.document;
   const section=doc.getElementById('fall-2027-offers');
   assert.ok(section);
-  assert.equal(section.querySelectorAll('li').length,20);
+  assert.equal(section.querySelectorAll('li').length,22);
   assert.equal(section.querySelectorAll('img,a,button').length,0);
   assert.equal((section.textContent.match(/（推研）/g)||[]).length,3);
   assert.doesNotMatch(section.textContent,/CJH|MZY|LYD|DXK|CSQ|ZX/);
