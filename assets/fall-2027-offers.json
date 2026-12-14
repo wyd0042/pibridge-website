@@ -1,5 +1,50 @@
 [
   {
+    "school": "伦敦大学学院",
+    "programme": "MSc Financial Mathematics",
+    "status": "录取"
+  },
+  {
+    "school": "伦敦大学学院",
+    "programme": "MSc Financial Risk Management",
+    "status": "录取"
+  },
+  {
+    "school": "香港科技大学",
+    "programme": "MSc Financial Mathematics",
+    "status": "录取"
+  },
+  {
+    "school": "香港科技大学",
+    "programme": "MSc Financial Mathematics",
+    "status": "录取"
+  },
+  {
+    "school": "香港科技大学",
+    "programme": "MSc Financial Mathematics",
+    "status": "录取"
+  },
+  {
+    "school": "香港科技大学",
+    "programme": "MSc Financial Mathematics",
+    "status": "录取"
+  },
+  {
+    "school": "南洋理工大学",
+    "programme": "MSc Enterprise Artificial Intelligence",
+    "status": "录取"
+  },
+  {
+    "school": "爱丁堡大学",
+    "programme": "MSc Operational Research with Risk",
+    "status": "录取"
+  },
+  {
+    "school": "伦敦政治经济学院",
+    "programme": "MSc Operations Research and Analytics",
+    "status": "录取"
+  },
+  {
     "school": "伦敦政治经济学院",
     "programme": "MSc Stochastic Finance and Machine Learning",
     "status": "录取"

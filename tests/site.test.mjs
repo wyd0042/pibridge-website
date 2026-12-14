@@ -157,14 +157,15 @@ test('four navigation links, mobile menu, Escape and compact header work',async(
 });
 
 test('27 Fall lists the current text-only results with recommendations identified',()=>{
- assert.equal(fall2027.length,22);
- assert.deepEqual(fall2027.slice(0,2).map(o=>o.programme),['MSc Stochastic Finance and Machine Learning','MSc Financial Statistics']);
+ assert.equal(fall2027.length,31);
+ assert.deepEqual(fall2027.slice(0,2).map(o=>o.programme),['MSc Financial Mathematics','MSc Financial Risk Management']);
+ assert.equal(fall2027.slice(2,6).filter(o=>o.school==='香港科技大学'&&o.programme==='MSc Financial Mathematics').length,4);
  assert.equal(fall2027.filter(o=>o.status==='推研').length,3);
  for(const page of ['index.html','cases.html']){
   const doc=new JSDOM(rendered[page]).window.document;
   const section=doc.getElementById('fall-2027-offers');
   assert.ok(section);
-  assert.equal(section.querySelectorAll('li').length,22);
+  assert.equal(section.querySelectorAll('li').length,31);
   assert.equal(section.querySelectorAll('img,a,button').length,0);
   assert.equal((section.textContent.match(/（推研）/g)||[]).length,3);
   assert.doesNotMatch(section.textContent,/CJH|MZY|LYD|DXK|CSQ|ZX/);

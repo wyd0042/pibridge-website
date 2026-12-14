@@ -68,3 +68,5 @@ LSE MSc Quantitative Methods for Risk Management 已加入现有 LSE 材料末�
 Offer 图片保留构建时生成的 WebP 缩略图优化（53 张）；照片卡片为静态展示，不可点击、不打开原图或放大弹窗。构建仍自动生成页面及缩略图。
 
 2026-12-01：27 Fall 文字名单新增 LSE MSc Stochastic Finance and Machine Learning、MSc Financial Statistics，按 LSE 官网名称及现有“学校＋项目”格式显示，共 22 条记录，包含原有 3 条推研。照片墙保持不变。
+
+2026-12-15：27 Fall 文字名单顶部新增 9 份录取，依次为 UCL 金融数学、金融风险管理，HKUST 金融数学 4 份，NTU 企业人工智能 1 份，爱丁堡 Operational Research with Risk，以及 LSE Operations Research and Analytics。项目名称按院校官网核对，现有记录顺序保留，共 31 条记录。
